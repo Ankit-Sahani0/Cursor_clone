@@ -1,6 +1,6 @@
 # Cursor Website Clone
 
-A pixel-perfect clone of the [Cursor](https://cursor.com) website homepage built with pure HTML and CSS.
+A clone of the [Cursor](https://cursor.com) website homepage built with pure HTML and CSS.
 
 ## Sections Recreated
 
@@ -97,10 +97,4 @@ Cursor_clone/
 2. Open `index.html` in your browser
 3. No build process required!
 
-## Author
 
-Built as part of Web Dev Cohort Assignment-1
-
-## License
-
-This project is for educational purposes only. All design rights belong to [Cursor](https://cursor.com).
